@@ -1,0 +1,4 @@
+__pycache__/
+brain_results.tsv
+ideas.txt
+.env*
